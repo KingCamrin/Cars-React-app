@@ -1,0 +1,85 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "AutoMart",
+      "description": "Quality used and new cars at great prices. Your trusted automotive partner since 1995.",
+      "phone_number": "555-1234",
+      "address": "123 Auto Lane, Car City, CC 12345",
+      "email": "info@automart.com",
+      "hours": "Mon-Fri: 9AM-7PM, Sat: 9AM-6PM, Sun: 11AM-5PM"
+    }
+  ],
+  "cars": [
+    {
+      "id": 1,
+      "name": "Honda Civic",
+      "make": "Honda",
+      "model": "Civic",
+      "description": "Reliable compact sedan with great fuel economy and modern safety features.",
+      "year": 2020,
+      "price": 19000,
+      "mileage": 23000,
+      "color": "Silver",
+      "transmission": "CVT",
+      "fuel_type": "Gasoline",
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Ford Mustang",
+      "make": "Ford",
+      "model": "Mustang",
+      "description": "Sporty coupe with powerful performance and iconic American muscle car styling.",
+      "year": 2019,
+      "price": 28000,
+      "mileage": 15000,
+      "color": "Red",
+      "transmission": "Manual",
+      "fuel_type": "Gasoline",
+      "image": "https://images.unsplash.com/photo-1594736797933-d0380ba1b0b6?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Toyota Camry",
+      "make": "Toyota",
+      "model": "Camry",
+      "description": "Mid-size sedan with excellent reliability, comfort, and advanced safety technology.",
+      "year": 2021,
+      "price": 24500,
+      "mileage": 18000,
+      "color": "White",
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Tesla Model 3",
+      "make": "Tesla",
+      "model": "Model 3",
+      "description": "Electric sedan with autopilot, impressive range, and cutting-edge technology.",
+      "year": 2022,
+      "price": 42000,
+      "mileage": 8000,
+      "color": "Black",
+      "transmission": "Single-Speed",
+      "fuel_type": "Electric",
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "BMW X5",
+      "make": "BMW",
+      "model": "X5",
+      "description": "Luxury SUV with premium interior, advanced technology, and superior performance.",
+      "year": 2020,
+      "price": 48000,
+      "mileage": 32000,
+      "color": "Blue",
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400&h=300&fit=crop"
+    }
+  ]
+}
